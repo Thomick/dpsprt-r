@@ -1,0 +1,29 @@
+Package: dpsprt
+Type: Package
+Title: Differentially Private Sequential Probability Ratio Tests
+Version: 1.0.0
+Author: Thomas Michel <thomas.michel.thmi@gmail.com>
+Maintainer: Thomas Michel <thomas.michel.thmi@gmail.com>
+Authors@R: person("Thomas", "Michel", email = "thomas.michel.thmi@gmail.com", role = c("aut", "cre"))
+Description: A comprehensive R package for Differentially Private Sequential 
+    Probability Ratio Tests. Provides clean, well-documented implementations of 
+    various DP-SPRT algorithms with rigorous privacy guarantees and comprehensive 
+    parameter validation. Includes Classical SPRT, DP-SPRT with Laplace noise, 
+    DP-SPRT with subsampling, DP-SPRT with tunable parameters, and DP-SPRT with 
+    Gaussian noise.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+Depends: 
+    R (>= 3.6.0)
+Imports:
+    R6,
+    stats
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    ggplot2
+URL: https://github.com/Thomick/dpsprt-r
+BugReports: https://github.com/Thomick/dpsprt-r/issues
+Keywords: differential privacy, hypothesis testing, sequential analysis, privacy-preserving statistics
