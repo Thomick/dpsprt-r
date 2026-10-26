@@ -10,7 +10,6 @@ if (!exists("ClassicalSPRT")) {
   source("../../R/dpsprt_laplace.R")
   source("../../R/dpsprt_gaussian.R")
   source("../../R/dpsprt_tuned.R")
-  source("../../R/dpsprt_subsampled.R")
   source("../../R/utils.R")
 }
 
@@ -67,13 +66,5 @@ cat("------------------\n")
 dp_tuned <- DPSPRTTuned$new(mu0 = 0.3, mu1 = 0.7, alpha = 0.05, beta = 0.05,
                            epsilon = 1.0, c1 = 0.5, c2 = 0.5, random_seed = 789)
 run_until_stop(dp_tuned, function() rbinom(1, 1, 0.6))
-cat("\n")
-
-# 5. DP-SPRT (Subsampled)
-cat("5. DP-SPRT (Subsampled)\n")
-cat("-----------------------\n")
-dp_subsampled <- DPSPRTSubsampled$new(mu0 = 0.3, mu1 = 0.7, alpha = 0.05, beta = 0.05,
-                                     epsilon = 1.0, random_seed = 654)
-run_until_stop(dp_subsampled, function() rbinom(1, 1, 0.6))
 
 cat("\n=== All algorithms completed ===\n")

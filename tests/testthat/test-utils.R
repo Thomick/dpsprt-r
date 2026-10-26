@@ -6,8 +6,8 @@ test_that("list_algorithms works", {
   expect_true(is.list(algorithms))
   
   # Check that it has the right algorithm names
-  expected_names <- c("ClassicalSPRT", "DPSPRT", "DPSPRTSubsampled", 
-                     "DPSPRTTuned", "DPSPRTGaussian")
+  expected_names <- c("ClassicalSPRT", "DPSPRT", "DPSPRTTuned",
+                     "DPSPRTGaussian")
   expect_equal(names(algorithms), expected_names)
   
   # Check that output was produced

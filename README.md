@@ -88,14 +88,7 @@ Differentially private SPRT with Laplace noise mechanism providing pure ε-diffe
 test <- DPSPRT$new(mu0 = 0.4, mu1 = 0.6, alpha = 0.05, beta = 0.05, epsilon = 1.0)
 ```
 
-### 3. DP-SPRT (Subsampled)  
-DP-SPRT with subsampling for privacy amplification - can achieve better utility-privacy tradeoffs.
-
-```r
-test <- DPSPRTSubsampled$new(mu0 = 0.4, mu1 = 0.6, alpha = 0.05, beta = 0.05, epsilon = 2.0)
-```
-
-### 4. DP-SPRT (Tuned)
+### 3. DP-SPRT (Tuned)
 DP-SPRT with tunable parameters c₁ and c₂ for optimizing performance on specific problems.
 
 ```r
@@ -106,7 +99,7 @@ test <- DPSPRTTuned$new(
 )
 ```
 
-### 5. DP-SPRT (Gaussian)
+### 4. DP-SPRT (Gaussian)
 DP-SPRT with Gaussian noise for (ε,δ)-differential privacy - often provides better utility.
 
 ```r

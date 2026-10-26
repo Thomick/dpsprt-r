@@ -12,7 +12,6 @@ list_algorithms <- function() {
   algorithms <- list(
     "ClassicalSPRT" = "Non-private Wald SPRT (baseline)",
     "DPSPRT" = "DP-SPRT with Laplace noise (pure \u03b5-DP)",
-    "DPSPRTSubsampled" = "DP-SPRT with subsampling amplification",
     "DPSPRTTuned" = "DP-SPRT with tunable parameters c\u2081, c\u2082",
     "DPSPRTGaussian" = "DP-SPRT with Gaussian noise ((\u03b5,\u03b4)-DP)"
   )

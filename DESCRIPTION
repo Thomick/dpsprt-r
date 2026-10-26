@@ -9,8 +9,7 @@ Description: A comprehensive R package for Differentially Private Sequential
     Probability Ratio Tests. Provides clean, well-documented implementations of 
     various DP-SPRT algorithms with rigorous privacy guarantees and comprehensive 
     parameter validation. Includes Classical SPRT, DP-SPRT with Laplace noise, 
-    DP-SPRT with subsampling, DP-SPRT with tunable parameters, and DP-SPRT with 
-    Gaussian noise.
+    DP-SPRT with tunable parameters, and DP-SPRT with Gaussian noise.
 License: MIT + file LICENSE
 Encoding: UTF-8
 RoxygenNote: 7.3.2

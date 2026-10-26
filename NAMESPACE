@@ -3,7 +3,6 @@
 export(ClassicalSPRT)
 export(DPSPRT)
 export(DPSPRTGaussian)
-export(DPSPRTSubsampled)
 export(DPSPRTTuned)
 export(list_algorithms)
 export(quick_demo)
